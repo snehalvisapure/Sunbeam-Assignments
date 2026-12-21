@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunbeam Infotech | College Admission</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-row">
+      <a class="brand" href="index.html">
+        <div class="logo">S</div>
+        <div>
+          <h1>Sunbeam Infotech</h1>
+          <p>Empowering Careers Through Technology</p>
+        </div>
+      </a>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html">Admission</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="banner">
+    <h2>Welcome to Sunbeam Infotech</h2>
+    <p>Build your future with quality education, expert faculty, industry-oriented training and excellent career opportunities.</p>
+    <a href="admission.html" class="btn">Apply for Admission</a>
+  </section>
+
+  <section id="courses" class="courses">
+    <div class="container">
+      <h2>Our Courses</h2>
+      <p class="subtitle">Explore our professional training programs and career-oriented courses.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="icon">💻</div>
+          <h3>CDAC Courses</h3>
+          <p>Professional postgraduate diploma programs designed to develop advanced IT skills and prepare students for careers in the software industry.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🎓</div>
+          <h3>Internship Courses</h3>
+          <p>Gain practical industry experience through hands-on projects, technical training and real-world application development.</p>
+        </article>
+        <article class="card">
+          <div class="icon">📚</div>
+          <h3>Modular Courses</h3>
+          <p>Learn specific technologies and programming skills through short-term, focused training programs designed for professional development.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="admission" class="admission">
+    <h2>Admission Enquiry</h2>
+    <p class="subtitle">Fill out the form below to enquire about admissions.</p>
+
+    <form action="#" method="post">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" pattern="[0-9]{10}" title="Enter a 10-digit phone number" required>
+
+      <label for="course">Select Course</label>
+      <select id="course" name="course" required>
+        <option value="">-- Select a Course --</option>
+        <option>CDAC Courses</option>
+        <option>Internship Courses</option>
+        <option>Modular Courses</option>
+      </select>
+
+      <label for="address">Address</label>
+      <textarea id="address" name="address" rows="3" placeholder="Enter your address" required></textarea>
+
+      <button type="submit">Submit Enquiry</button>
+    </form>
+  </section>
+
+  <footer>
+    <h3>Sunbeam Infotech</h3>
+    <p>Address: Pune, Maharashtra, India</p>
+    <p>Email: <a href="mailto:info@sunbeaminfo.in">info@sunbeaminfo.in</a></p>
+    <p>Phone: +91 20 2440 3095</p>
+    <hr>
+    <p>2026 Sunbeam Infotech. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
