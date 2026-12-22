@@ -1,0 +1,89 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f4ff;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+.cntApplication {
+    background-color: white;
+    width: 500px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px lightgray;
+}
+
+h3 {
+    font-size: 28px;
+}
+
+.counter {
+    background-color: #eeeeee;
+    padding: 20px;
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+button {
+    padding: 15px 20px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.decrement {
+    background-color: #dc2626;
+}
+
+.increment {
+    background-color: green;
+}
+
+.reset {
+    background-color: gray;
+}
+
+.values {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.values div {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px lightgray;
+    text-align: center;
+    width: 130px;
+}
+
+.positive {
+    color: green;
+}
+
+.negative {
+    color: red;
+}
+
+.zero {
+    color: black;
+}
