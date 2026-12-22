@@ -27,7 +27,7 @@ function display(){
         document.getElementById("negative").innerHTML=0;
         document.getElementById("zero").innerHTML=0;
 
-    }
+    } 
     else if(count<0){
         counter.style.color = "red";
 
